@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.active{
+  border-top: 2px solid white;
+  border-bottom: 2px solid white;
+}
+td, th{
+padding: 1rem;
+}
